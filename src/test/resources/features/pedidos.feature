@@ -38,7 +38,7 @@ Funcionalidade: Pedidos na hamburgueria Peppa Lanches
     E desconto igual a 10
     Então o sistema deve retornar 21,6
   
-  @sla
+  @tempo
   Cenário: Calcular tempo estimado de preparo
     Dado quantidade igual a 5
     Então o sistema de retorna tempo estimado igual a 18

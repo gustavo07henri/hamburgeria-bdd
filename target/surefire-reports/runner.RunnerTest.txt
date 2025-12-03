@@ -1,14 +1,4 @@
 -------------------------------------------------------------------------------
 Test set: runner.RunnerTest
 -------------------------------------------------------------------------------
-Tests run: 5, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 0.113 s <<< FAILURE! -- in runner.RunnerTest
-Pedidos na hamburgueria Peppa Lanches.Pedido simples de item existente -- Time elapsed: 0.049 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: expected: <250.0> but was: <25.0>
-	at steps.PedidoSteps.deve_retornar_valor(PedidoSteps.java:62)
-	at ✽.o sistema deve retornar o valor total 25.0(classpath:features/pedidos.feature:20)
-
-Pedidos na hamburgueria Peppa Lanches.Pedido com desconto de 10 por cento -- Time elapsed: 0.005 s <<< FAILURE!
-org.opentest4j.AssertionFailedError: Erro inesperado Desconto inválido
-	at steps.PedidoSteps.o_sistema_deve_retornar(PedidoSteps.java:84)
-	at ✽.o sistema deve retornar 21.6(classpath:features/pedidos.feature:39)
-
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.115 s -- in runner.RunnerTest

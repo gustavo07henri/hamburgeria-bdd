@@ -83,8 +83,8 @@ public class PedidoSteps {
     @Então("o sistema de retorna tempo estimado igual a {int}")
     public void tempo_esperado(int esperado){
         try {
-            resultado = pedido.calcularTempoEstimado(quantidade);
-            assertEquals(esperado, (int) resultado);
+            tempo = pedido.calcularTempoEstimado(quantidade);
+            assertEquals(esperado, tempo);
         }catch (Exception e){
             mensagemError = e.getMessage();
             fail("Erro inesperado " + mensagemError);
